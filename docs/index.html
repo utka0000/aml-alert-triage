@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alert triage demo</title>
+<meta name="description" content="Work through a ranked money-laundering alert queue with evidence-cited case notes.">
+<link rel="stylesheet" href="demo.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>Alert triage</h1>
+    <p>Pick an alert, check the note against the payments, then decide. All data is synthetic.</p>
+  </div>
+  <div class="tally"><span id="tally"></span>
+    <button id="export" type="button">Download decision log</button></div>
+</header>
+<p id="banner" class="banner" hidden></p>
+<main>
+  <nav aria-label="Alert queue"><h2>Queue</h2><ol id="queue"></ol></nav>
+  <article id="case" aria-live="polite"></article>
+</main>
+<script src="cases.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
