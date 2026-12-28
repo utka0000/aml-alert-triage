@@ -1,0 +1,255 @@
+{
+  "source": "HI-Small_Trans.csv",
+  "data": {
+    "transactions": 5077237,
+    "laundering_transactions": 4522,
+    "first_day": "2022-09-01",
+    "days": 10,
+    "dropped_tail_transactions": 1108,
+    "dropped_tail_laundering": 655
+  },
+  "train_days": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "val_days": [
+    6,
+    7
+  ],
+  "test_days": [
+    8,
+    9
+  ],
+  "account_days": {
+    "train": 1096624,
+    "val": 449978,
+    "test": 494438
+  },
+  "test_true_rate": 0.0030297024096044398,
+  "rule_alerts_on_test_days": 29509,
+  "rule_thresholds": {
+    "value": 29519091.964500017,
+    "senders": 5.0,
+    "receivers": 9.0,
+    "moved": 1215696.6416183265,
+    "fx": 1.0
+  },
+  "trees": 489,
+  "headline_reviews_per_day": 500,
+  "recall_gap_model_minus_rules_95ci": [
+    0.3857442348008386,
+    0.4580712788259958
+  ],
+  "workloads": {
+    "100": {
+      "rules": {
+        "reviewed": 200,
+        "true_alerts": 33,
+        "false_alerts": 167,
+        "precision": 0.165,
+        "laundering_tx_caught": 141,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.14779874213836477
+      },
+      "rules_reranked": {
+        "reviewed": 200,
+        "true_alerts": 117,
+        "false_alerts": 83,
+        "precision": 0.585,
+        "laundering_tx_caught": 356,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.3731656184486373
+      },
+      "model": {
+        "reviewed": 200,
+        "true_alerts": 198,
+        "false_alerts": 2,
+        "precision": 0.99,
+        "laundering_tx_caught": 373,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.3909853249475891
+      },
+      "model_no_format": {
+        "reviewed": 200,
+        "true_alerts": 187,
+        "false_alerts": 13,
+        "precision": 0.935,
+        "laundering_tx_caught": 360,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.37735849056603776
+      }
+    },
+    "250": {
+      "rules": {
+        "reviewed": 500,
+        "true_alerts": 46,
+        "false_alerts": 454,
+        "precision": 0.092,
+        "laundering_tx_caught": 166,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.1740041928721174
+      },
+      "rules_reranked": {
+        "reviewed": 500,
+        "true_alerts": 148,
+        "false_alerts": 352,
+        "precision": 0.296,
+        "laundering_tx_caught": 392,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.4109014675052411
+      },
+      "model": {
+        "reviewed": 500,
+        "true_alerts": 409,
+        "false_alerts": 91,
+        "precision": 0.818,
+        "laundering_tx_caught": 559,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.5859538784067087
+      },
+      "model_no_format": {
+        "reviewed": 500,
+        "true_alerts": 328,
+        "false_alerts": 172,
+        "precision": 0.656,
+        "laundering_tx_caught": 499,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.5230607966457023
+      }
+    },
+    "500": {
+      "rules": {
+        "reviewed": 1000,
+        "true_alerts": 77,
+        "false_alerts": 923,
+        "precision": 0.077,
+        "laundering_tx_caught": 235,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.24633123689727462
+      },
+      "rules_reranked": {
+        "reviewed": 1000,
+        "true_alerts": 186,
+        "false_alerts": 814,
+        "precision": 0.186,
+        "laundering_tx_caught": 431,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.45178197064989517
+      },
+      "model": {
+        "reviewed": 1000,
+        "true_alerts": 560,
+        "false_alerts": 440,
+        "precision": 0.56,
+        "laundering_tx_caught": 638,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.6687631027253669
+      },
+      "model_no_format": {
+        "reviewed": 1000,
+        "true_alerts": 423,
+        "false_alerts": 577,
+        "precision": 0.423,
+        "laundering_tx_caught": 578,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.6058700209643606
+      }
+    },
+    "1000": {
+      "rules": {
+        "reviewed": 2000,
+        "true_alerts": 142,
+        "false_alerts": 1858,
+        "precision": 0.071,
+        "laundering_tx_caught": 334,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.350104821802935
+      },
+      "rules_reranked": {
+        "reviewed": 2000,
+        "true_alerts": 245,
+        "false_alerts": 1755,
+        "precision": 0.1225,
+        "laundering_tx_caught": 488,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.5115303983228512
+      },
+      "model": {
+        "reviewed": 2000,
+        "true_alerts": 664,
+        "false_alerts": 1336,
+        "precision": 0.332,
+        "laundering_tx_caught": 692,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.7253668763102725
+      },
+      "model_no_format": {
+        "reviewed": 2000,
+        "true_alerts": 534,
+        "false_alerts": 1466,
+        "precision": 0.267,
+        "laundering_tx_caught": 647,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.6781970649895178
+      }
+    },
+    "2000": {
+      "rules": {
+        "reviewed": 4000,
+        "true_alerts": 160,
+        "false_alerts": 3840,
+        "precision": 0.04,
+        "laundering_tx_caught": 357,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.3742138364779874
+      },
+      "rules_reranked": {
+        "reviewed": 4000,
+        "true_alerts": 260,
+        "false_alerts": 3740,
+        "precision": 0.065,
+        "laundering_tx_caught": 497,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.5209643605870021
+      },
+      "model": {
+        "reviewed": 4000,
+        "true_alerts": 783,
+        "false_alerts": 3217,
+        "precision": 0.19575,
+        "laundering_tx_caught": 771,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.8081761006289309
+      },
+      "model_no_format": {
+        "reviewed": 4000,
+        "true_alerts": 655,
+        "false_alerts": 3345,
+        "precision": 0.16375,
+        "laundering_tx_caught": 716,
+        "laundering_tx_total": 954,
+        "laundering_tx_recall": 0.750524109014675
+      }
+    }
+  },
+  "top_features": [
+    "d1_share_ach",
+    "d3_share_ach",
+    "d3_currencies",
+    "d1_in_max_usd",
+    "d1_out_max_usd",
+    "d3_in_usd",
+    "d1_share_cheque",
+    "nb_fan_out_avg",
+    "d1_in_usd",
+    "nb_fan_out_max",
+    "nb_fan_in_max",
+    "nb_fan_in_avg",
+    "d3_in_max_usd",
+    "d1_out_usd",
+    "d3_out_max_usd"
+  ]
+}
